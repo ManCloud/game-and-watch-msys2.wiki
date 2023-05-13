@@ -44,7 +44,7 @@ Please make sure that the "system settings" as well as the "programmer" are set 
 The Settings Menu gives you the option to specify what your target configuration shall look like and which hardware you have.
 
  * System: choose between "mario" and "zelda" (default: zelda)
- * Adapter: choose beteen pico(probe) and stlink
+ * Adapter: choose between pico(probe) and stlink
  * Storage: set EXTFLASH capacity (between 4 and 512 Mbytes - in powers of 2)
  * Triple Boot: choose, whether you want to have dual-boot or triple-boot functionality (e.g. Stock + Retro-Go; Stock + Retro-Go + Zelda3)
  * Clean Build: Set if you always want to clean the project before you build (should be enabled after you changed Storage or System Settings)
